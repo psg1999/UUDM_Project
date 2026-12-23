@@ -1,0 +1,519 @@
+﻿column,label,category
+X1,1인가구수_1_20,single_person_households
+X2,1인가구수_1_25,single_person_households
+X3,1인가구수_1_30,single_person_households
+X4,1인가구수_1_35,single_person_households
+X5,1인가구수_1_40,single_person_households
+X6,1인가구수_1_45,single_person_households
+X7,1인가구수_1_50,single_person_households
+X8,1인가구수_1_55,single_person_households
+X9,1인가구수_1_60,single_person_households
+X10,1인가구수_1_65,single_person_households
+X11,1인가구수_1_70,single_person_households
+X12,1인가구수_1_75,single_person_households
+X13,1인가구수_2_20,single_person_households
+X14,1인가구수_2_25,single_person_households
+X15,1인가구수_2_30,single_person_households
+X16,1인가구수_2_35,single_person_households
+X17,1인가구수_2_40,single_person_households
+X18,1인가구수_2_45,single_person_households
+X19,1인가구수_2_50,single_person_households
+X20,1인가구수_2_55,single_person_households
+X21,1인가구수_2_60,single_person_households
+X22,1인가구수_2_65,single_person_households
+X23,1인가구수_2_70,single_person_households
+X24,1인가구수_2_75,single_person_households
+X25,202401_가스사용량,gas
+X26,202401_전기사용량,electricity
+X27,202402_가스사용량,gas
+X28,202402_전기사용량,electricity
+X29,202403_가스사용량,gas
+X30,202403_전기사용량,electricity
+X31,202404_가스사용량,gas
+X32,202404_전기사용량,electricity
+X33,202405_가스사용량,gas
+X34,202405_전기사용량,electricity
+X35,202406_가스사용량,gas
+X36,202406_전기사용량,electricity
+X37,202407_가스사용량,gas
+X38,202407_전기사용량,electricity
+X39,202408_가스사용량,gas
+X40,202408_전기사용량,electricity
+X41,202409_가스사용량,gas
+X42,202409_전기사용량,electricity
+X43,202410_가스사용량,gas
+X44,202410_전기사용량,electricity
+X45,202411_가스사용량,gas
+X46,202411_전기사용량,electricity
+X47,202412_가스사용량,gas
+X48,202412_전기사용량,electricity
+X49,건설업사업체수,business_establishments
+X50,건설업종사자수,employees
+X51,경유합계 : 계,vehicle_registrations
+X52,경유합계 : 영업용특수,vehicle_registrations
+X53,경유합계 : 자가용_승용,vehicle_registrations
+X54,경유합계 : 자가용승합,vehicle_registrations
+X55,경유합계 : 자가용특수,vehicle_registrations
+X56,경유합계 : 자가용화물,vehicle_registrations
+X57,공공행정 국방 및 사회보장 행정사업체수,business_establishments
+X58,공공행정 국방 및 사회보장 행정종사자수,employees
+X59,교육 서비스업사업체수,business_establishments
+X60,교육 서비스업종사자수,employees
+X61,금융 및 보험업사업체수,business_establishments
+X62,금융 및 보험업종사자수,employees
+X63,기타연료합계 : 계,vehicle_registrations
+X64,기타연료합계 : 자가용특수,vehicle_registrations
+X65,남자0세부터9세생활인구수,defacto_age_gender
+X66,남자10세부터14세생활인구수,defacto_age_gender
+X67,남자15세부터19세생활인구수,defacto_age_gender
+X68,남자20세부터24세생활인구수,defacto_age_gender
+X69,남자25세부터29세생활인구수,defacto_age_gender
+X70,남자30세부터34세생활인구수,defacto_age_gender
+X71,남자35세부터39세생활인구수,defacto_age_gender
+X72,남자40세부터44세생활인구수,defacto_age_gender
+X73,남자45세부터49세생활인구수,defacto_age_gender
+X74,남자50세부터54세생활인구수,defacto_age_gender
+X75,남자55세부터59세생활인구수,defacto_age_gender
+X76,남자60세부터64세생활인구수,defacto_age_gender
+X77,남자65세부터69세생활인구수,defacto_age_gender
+X78,남자70세이상생활인구수,defacto_age_gender
+X79,도매 및 소매업사업체수,business_establishments
+X80,도매 및 소매업종사자수,employees
+X81,도착지기준_주말_버스승객수,public_transport
+X82,도착지기준_주말_지하철승객수,public_transport
+X83,도착지기준_주말_총승객수,public_transport
+X84,도착지기준_주중_버스승객수,public_transport
+X85,도착지기준_주중_지하철승객수,public_transport
+X86,도착지기준_주중_총승객수,public_transport
+X87,동영상서비스 이용이 많은 집단_1_20,citizen_living_data
+X88,동영상서비스 이용이 많은 집단_1_25,citizen_living_data
+X89,동영상서비스 이용이 많은 집단_1_30,citizen_living_data
+X90,동영상서비스 이용이 많은 집단_1_35,citizen_living_data
+X91,동영상서비스 이용이 많은 집단_1_40,citizen_living_data
+X92,동영상서비스 이용이 많은 집단_1_45,citizen_living_data
+X93,동영상서비스 이용이 많은 집단_1_50,citizen_living_data
+X94,동영상서비스 이용이 많은 집단_1_55,citizen_living_data
+X95,동영상서비스 이용이 많은 집단_1_60,citizen_living_data
+X96,동영상서비스 이용이 많은 집단_1_65,citizen_living_data
+X97,동영상서비스 이용이 많은 집단_1_70,citizen_living_data
+X98,동영상서비스 이용이 많은 집단_2_20,citizen_living_data
+X99,동영상서비스 이용이 많은 집단_2_25,citizen_living_data
+X100,동영상서비스 이용이 많은 집단_2_30,citizen_living_data
+X101,동영상서비스 이용이 많은 집단_2_35,citizen_living_data
+X102,동영상서비스 이용이 많은 집단_2_40,citizen_living_data
+X103,동영상서비스 이용이 많은 집단_2_45,citizen_living_data
+X104,동영상서비스 이용이 많은 집단_2_50,citizen_living_data
+X105,동영상서비스 이용이 많은 집단_2_55,citizen_living_data
+X106,동영상서비스 이용이 많은 집단_2_60,citizen_living_data
+X107,동영상서비스 이용이 많은 집단_2_65,citizen_living_data
+X108,동영상서비스 이용이 많은 집단_2_70,citizen_living_data
+X109,동영상서비스 이용이 많은 집단_2_75,citizen_living_data
+X110,보건업 및 사회복지 서비스업사업체수,business_establishments
+X111,보건업 및 사회복지 서비스업종사자수,employees
+X112,부동산업사업체수,business_establishments
+X113,부동산업종사자수,employees
+X114,사업시설 관리 사업 지원 및 임대 서비스업사업체수,business_establishments
+X115,사업시설 관리 사업 지원 및 임대 서비스업종사자수,employees
+X116,생활서비스 이용이 많은 집단_1_25,citizen_living_data
+X117,생활서비스 이용이 많은 집단_1_30,citizen_living_data
+X118,생활서비스 이용이 많은 집단_1_35,citizen_living_data
+X119,생활서비스 이용이 많은 집단_1_40,citizen_living_data
+X120,생활서비스 이용이 많은 집단_1_45,citizen_living_data
+X121,생활서비스 이용이 많은 집단_1_50,citizen_living_data
+X122,생활서비스 이용이 많은 집단_1_55,citizen_living_data
+X123,생활서비스 이용이 많은 집단_1_60,citizen_living_data
+X124,생활서비스 이용이 많은 집단_1_65,citizen_living_data
+X125,생활서비스 이용이 많은 집단_1_75,citizen_living_data
+X126,생활서비스 이용이 많은 집단_2_20,citizen_living_data
+X127,생활서비스 이용이 많은 집단_2_25,citizen_living_data
+X128,생활서비스 이용이 많은 집단_2_30,citizen_living_data
+X129,생활서비스 이용이 많은 집단_2_35,citizen_living_data
+X130,생활서비스 이용이 많은 집단_2_40,citizen_living_data
+X131,생활서비스 이용이 많은 집단_2_45,citizen_living_data
+X132,생활서비스 이용이 많은 집단_2_50,citizen_living_data
+X133,생활서비스 이용이 많은 집단_2_55,citizen_living_data
+X134,생활서비스 이용이 많은 집단_2_60,citizen_living_data
+X135,생활서비스 이용이 많은 집단_2_65,citizen_living_data
+X136,생활서비스 이용이 많은 집단_2_70,citizen_living_data
+X137,생활서비스 이용이 많은 집단_2_75,citizen_living_data
+X138,숙박 및 음식점업사업체수,business_establishments
+X139,숙박 및 음식점업종사자수,employees
+X140,시작주중새벽건수,public_bicycles
+X141,시작주중오전건수,public_bicycles
+X142,시작주중오후건수,public_bicycles
+X143,시작주중저녁건수,public_bicycles
+X144,엘피지합계 : 계,vehicle_registrations
+X145,엘피지합계 : 영업용승합,vehicle_registrations
+X146,엘피지합계 : 영업용특수,vehicle_registrations
+X147,엘피지합계 : 자가용승합,vehicle_registrations
+X148,엘피지합계 : 자가용특수,vehicle_registrations
+X149,엘피지합계 : 자가용화물,vehicle_registrations
+X150,여자0세부터9세생활인구수,defacto_age_gender
+X151,여자10세부터14세생활인구수,defacto_age_gender
+X152,여자15세부터19세생활인구수,defacto_age_gender
+X153,여자20세부터24세생활인구수,defacto_age_gender
+X154,여자25세부터29세생활인구수,defacto_age_gender
+X155,여자30세부터34세생활인구수,defacto_age_gender
+X156,여자35세부터39세생활인구수,defacto_age_gender
+X157,여자40세부터44세생활인구수,defacto_age_gender
+X158,여자45세부터49세생활인구수,defacto_age_gender
+X159,여자50세부터54세생활인구수,defacto_age_gender
+X160,여자55세부터59세생활인구수,defacto_age_gender
+X161,여자60세부터64세생활인구수,defacto_age_gender
+X162,여자65세부터69세생활인구수,defacto_age_gender
+X163,여자70세이상생활인구수,defacto_age_gender
+X164,예술 스포츠 및 여가관련 서비스업사업체수,business_establishments
+X165,예술 스포츠 및 여가관련 서비스업종사자수,employees
+X166,외출-커뮤니케이션이 모두 적은 집단(전체)_1_30,citizen_living_data
+X167,외출-커뮤니케이션이 모두 적은 집단(전체)_1_35,citizen_living_data
+X168,외출-커뮤니케이션이 모두 적은 집단(전체)_1_50,citizen_living_data
+X169,외출-커뮤니케이션이 모두 적은 집단(전체)_1_60,citizen_living_data
+X170,외출-커뮤니케이션이 모두 적은 집단(전체)_2_40,citizen_living_data
+X171,외출-커뮤니케이션이 모두 적은 집단(전체)_2_55,citizen_living_data
+X172,외출-커뮤니케이션이 모두 적은 집단(전체)_2_60,citizen_living_data
+X173,외출이 매우 많은 집단_1_20,citizen_living_data
+X174,외출이 매우 많은 집단_1_25,citizen_living_data
+X175,외출이 매우 많은 집단_1_30,citizen_living_data
+X176,외출이 매우 많은 집단_1_35,citizen_living_data
+X177,외출이 매우 많은 집단_1_40,citizen_living_data
+X178,외출이 매우 많은 집단_1_45,citizen_living_data
+X179,외출이 매우 많은 집단_1_50,citizen_living_data
+X180,외출이 매우 많은 집단_1_55,citizen_living_data
+X181,외출이 매우 많은 집단_1_60,citizen_living_data
+X182,외출이 매우 많은 집단_1_65,citizen_living_data
+X183,외출이 매우 많은 집단_1_70,citizen_living_data
+X184,외출이 매우 많은 집단_1_75,citizen_living_data
+X185,외출이 매우 많은 집단_2_20,citizen_living_data
+X186,외출이 매우 많은 집단_2_25,citizen_living_data
+X187,외출이 매우 많은 집단_2_30,citizen_living_data
+X188,외출이 매우 많은 집단_2_35,citizen_living_data
+X189,외출이 매우 많은 집단_2_40,citizen_living_data
+X190,외출이 매우 많은 집단_2_45,citizen_living_data
+X191,외출이 매우 많은 집단_2_50,citizen_living_data
+X192,외출이 매우 많은 집단_2_55,citizen_living_data
+X193,외출이 매우 많은 집단_2_60,citizen_living_data
+X194,외출이 매우 많은 집단_2_65,citizen_living_data
+X195,외출이 매우 많은 집단_2_70,citizen_living_data
+X196,외출이 매우 많은 집단_2_75,citizen_living_data
+X197,외출이 매우 적은 집단(전체)_1_25,citizen_living_data
+X198,외출이 매우 적은 집단(전체)_1_30,citizen_living_data
+X199,외출이 매우 적은 집단(전체)_1_35,citizen_living_data
+X200,외출이 매우 적은 집단(전체)_1_40,citizen_living_data
+X201,외출이 매우 적은 집단(전체)_1_45,citizen_living_data
+X202,외출이 매우 적은 집단(전체)_1_50,citizen_living_data
+X203,외출이 매우 적은 집단(전체)_1_55,citizen_living_data
+X204,외출이 매우 적은 집단(전체)_1_60,citizen_living_data
+X205,외출이 매우 적은 집단(전체)_1_65,citizen_living_data
+X206,외출이 매우 적은 집단(전체)_2_25,citizen_living_data
+X207,외출이 매우 적은 집단(전체)_2_35,citizen_living_data
+X208,외출이 매우 적은 집단(전체)_2_40,citizen_living_data
+X209,외출이 매우 적은 집단(전체)_2_45,citizen_living_data
+X210,외출이 매우 적은 집단(전체)_2_50,citizen_living_data
+X211,외출이 매우 적은 집단(전체)_2_55,citizen_living_data
+X212,외출이 매우 적은 집단(전체)_2_65,citizen_living_data
+X213,운수 및 창고업사업체수,business_establishments
+X214,운수 및 창고업종사자수,employees
+X215,일반수급자가구 (가구)소계,basic_living_recipients
+X216,일반수급자인원 (명)남자,basic_living_recipients
+X217,일반수급자인원 (명)소계,basic_living_recipients
+X218,일반수급자인원 (명)여자,basic_living_recipients
+X219,재정상태에 대한 관심집단_1_25,citizen_living_data
+X220,재정상태에 대한 관심집단_1_30,citizen_living_data
+X221,재정상태에 대한 관심집단_1_35,citizen_living_data
+X222,재정상태에 대한 관심집단_1_40,citizen_living_data
+X223,재정상태에 대한 관심집단_1_45,citizen_living_data
+X224,재정상태에 대한 관심집단_1_50,citizen_living_data
+X225,재정상태에 대한 관심집단_1_55,citizen_living_data
+X226,재정상태에 대한 관심집단_1_65,citizen_living_data
+X227,재정상태에 대한 관심집단_1_70,citizen_living_data
+X228,재정상태에 대한 관심집단_1_75,citizen_living_data
+X229,재정상태에 대한 관심집단_2_20,citizen_living_data
+X230,재정상태에 대한 관심집단_2_25,citizen_living_data
+X231,재정상태에 대한 관심집단_2_30,citizen_living_data
+X232,재정상태에 대한 관심집단_2_35,citizen_living_data
+X233,재정상태에 대한 관심집단_2_40,citizen_living_data
+X234,재정상태에 대한 관심집단_2_45,citizen_living_data
+X235,재정상태에 대한 관심집단_2_50,citizen_living_data
+X236,재정상태에 대한 관심집단_2_55,citizen_living_data
+X237,재정상태에 대한 관심집단_2_60,citizen_living_data
+X238,재정상태에 대한 관심집단_2_65,citizen_living_data
+X239,재정상태에 대한 관심집단_2_75,citizen_living_data
+X240,전기합계 : 계,vehicle_registrations
+X241,전기합계 : 영업용특수,vehicle_registrations
+X242,전기합계 : 자가용승합,vehicle_registrations
+X243,전문 과학 및 기술 서비스업사업체수,business_establishments
+X244,전문 과학 및 기술 서비스업종사자수,employees
+X245,전체 합계 : 계,vehicle_registrations
+X246,전체 합계 : 영업용승합,vehicle_registrations
+X247,전체 합계 : 영업용특수,vehicle_registrations
+X248,전체 합계 : 자가용_승용,vehicle_registrations
+X249,전체 합계 : 자가용승합,vehicle_registrations
+X250,전체 합계 : 자가용특수,vehicle_registrations
+X251,전체 합계 : 자가용화물,vehicle_registrations
+X252,정보통신업사업체수,business_establishments
+X253,정보통신업종사자수,employees
+X254,제조업사업체수,business_establishments
+X255,제조업종사자수,employees
+X256,조건부 수급자가구 (가구)소계,basic_living_recipients
+X257,조건부 수급자인원 (명)남자,basic_living_recipients
+X258,조건부 수급자인원 (명)소계,basic_living_recipients
+X259,종료주말새벽건수,public_bicycles
+X260,종료주말오전건수,public_bicycles
+X261,종료주말오후건수,public_bicycles
+X262,종료주말저녁건수,public_bicycles
+X263,종료주중새벽건수,public_bicycles
+X264,종료주중오전건수,public_bicycles
+X265,종료주중오후건수,public_bicycles
+X266,종료주중저녁건수,public_bicycles
+X267,주말_새벽_0세부터9세,defacto_temporal
+X268,주말_새벽_10세부터14세,defacto_temporal
+X269,주말_새벽_15세부터19세,defacto_temporal
+X270,주말_새벽_20세부터24세,defacto_temporal
+X271,주말_새벽_25세부터29세,defacto_temporal
+X272,주말_새벽_30세부터34세,defacto_temporal
+X273,주말_새벽_35세부터39세,defacto_temporal
+X274,주말_새벽_40세부터44세,defacto_temporal
+X275,주말_새벽_45세부터49세,defacto_temporal
+X276,주말_새벽_50세부터54세,defacto_temporal
+X277,주말_새벽_55세부터59세,defacto_temporal
+X278,주말_새벽_60세부터64세,defacto_temporal
+X279,주말_새벽_65세부터69세,defacto_temporal
+X280,주말_새벽_70세이상,defacto_temporal
+X281,주말_오전_0세부터9세,defacto_temporal
+X282,주말_오전_10세부터14세,defacto_temporal
+X283,주말_오전_15세부터19세,defacto_temporal
+X284,주말_오전_20세부터24세,defacto_temporal
+X285,주말_오전_25세부터29세,defacto_temporal
+X286,주말_오전_30세부터34세,defacto_temporal
+X287,주말_오전_35세부터39세,defacto_temporal
+X288,주말_오전_40세부터44세,defacto_temporal
+X289,주말_오전_45세부터49세,defacto_temporal
+X290,주말_오전_50세부터54세,defacto_temporal
+X291,주말_오전_55세부터59세,defacto_temporal
+X292,주말_오전_60세부터64세,defacto_temporal
+X293,주말_오전_65세부터69세,defacto_temporal
+X294,주말_오전_70세이상,defacto_temporal
+X295,주말_오후_0세부터9세,defacto_temporal
+X296,주말_오후_10세부터14세,defacto_temporal
+X297,주말_오후_15세부터19세,defacto_temporal
+X298,주말_오후_20세부터24세,defacto_temporal
+X299,주말_오후_25세부터29세,defacto_temporal
+X300,주말_오후_30세부터34세,defacto_temporal
+X301,주말_오후_35세부터39세,defacto_temporal
+X302,주말_오후_40세부터44세,defacto_temporal
+X303,주말_오후_45세부터49세,defacto_temporal
+X304,주말_오후_50세부터54세,defacto_temporal
+X305,주말_오후_55세부터59세,defacto_temporal
+X306,주말_오후_60세부터64세,defacto_temporal
+X307,주말_오후_65세부터69세,defacto_temporal
+X308,주말_오후_70세이상,defacto_temporal
+X309,주말_저녁_0세부터9세,defacto_temporal
+X310,주말_저녁_10세부터14세,defacto_temporal
+X311,주말_저녁_15세부터19세,defacto_temporal
+X312,주말_저녁_20세부터24세,defacto_temporal
+X313,주말_저녁_25세부터29세,defacto_temporal
+X314,주말_저녁_30세부터34세,defacto_temporal
+X315,주말_저녁_35세부터39세,defacto_temporal
+X316,주말_저녁_40세부터44세,defacto_temporal
+X317,주말_저녁_45세부터49세,defacto_temporal
+X318,주말_저녁_50세부터54세,defacto_temporal
+X319,주말_저녁_55세부터59세,defacto_temporal
+X320,주말_저녁_60세부터64세,defacto_temporal
+X321,주말_저녁_65세부터69세,defacto_temporal
+X322,주말_저녁_70세이상,defacto_temporal
+X323,주말새벽건수,public_bicycles
+X324,주말오전건수,public_bicycles
+X325,주말오후건수,public_bicycles
+X326,주말저녁건수,public_bicycles
+X327,주중_새벽_0세부터9세,defacto_temporal
+X328,주중_새벽_10세부터14세,defacto_temporal
+X329,주중_새벽_15세부터19세,defacto_temporal
+X330,주중_새벽_20세부터24세,defacto_temporal
+X331,주중_새벽_25세부터29세,defacto_temporal
+X332,주중_새벽_30세부터34세,defacto_temporal
+X333,주중_새벽_35세부터39세,defacto_temporal
+X334,주중_새벽_40세부터44세,defacto_temporal
+X335,주중_새벽_45세부터49세,defacto_temporal
+X336,주중_새벽_50세부터54세,defacto_temporal
+X337,주중_새벽_55세부터59세,defacto_temporal
+X338,주중_새벽_60세부터64세,defacto_temporal
+X339,주중_새벽_65세부터69세,defacto_temporal
+X340,주중_새벽_70세이상,defacto_temporal
+X341,주중_오전_0세부터9세,defacto_temporal
+X342,주중_오전_10세부터14세,defacto_temporal
+X343,주중_오전_15세부터19세,defacto_temporal
+X344,주중_오전_20세부터24세,defacto_temporal
+X345,주중_오전_25세부터29세,defacto_temporal
+X346,주중_오전_30세부터34세,defacto_temporal
+X347,주중_오전_35세부터39세,defacto_temporal
+X348,주중_오전_40세부터44세,defacto_temporal
+X349,주중_오전_45세부터49세,defacto_temporal
+X350,주중_오전_50세부터54세,defacto_temporal
+X351,주중_오전_55세부터59세,defacto_temporal
+X352,주중_오전_60세부터64세,defacto_temporal
+X353,주중_오전_65세부터69세,defacto_temporal
+X354,주중_오전_70세이상,defacto_temporal
+X355,주중_오후_0세부터9세,defacto_temporal
+X356,주중_오후_10세부터14세,defacto_temporal
+X357,주중_오후_15세부터19세,defacto_temporal
+X358,주중_오후_20세부터24세,defacto_temporal
+X359,주중_오후_25세부터29세,defacto_temporal
+X360,주중_오후_30세부터34세,defacto_temporal
+X361,주중_오후_35세부터39세,defacto_temporal
+X362,주중_오후_40세부터44세,defacto_temporal
+X363,주중_오후_45세부터49세,defacto_temporal
+X364,주중_오후_50세부터54세,defacto_temporal
+X365,주중_오후_55세부터59세,defacto_temporal
+X366,주중_오후_60세부터64세,defacto_temporal
+X367,주중_오후_65세부터69세,defacto_temporal
+X368,주중_오후_70세이상,defacto_temporal
+X369,주중_저녁_0세부터9세,defacto_temporal
+X370,주중_저녁_10세부터14세,defacto_temporal
+X371,주중_저녁_15세부터19세,defacto_temporal
+X372,주중_저녁_20세부터24세,defacto_temporal
+X373,주중_저녁_25세부터29세,defacto_temporal
+X374,주중_저녁_30세부터34세,defacto_temporal
+X375,주중_저녁_35세부터39세,defacto_temporal
+X376,주중_저녁_40세부터44세,defacto_temporal
+X377,주중_저녁_45세부터49세,defacto_temporal
+X378,주중_저녁_50세부터54세,defacto_temporal
+X379,주중_저녁_55세부터59세,defacto_temporal
+X380,주중_저녁_60세부터64세,defacto_temporal
+X381,주중_저녁_65세부터69세,defacto_temporal
+X382,주중_저녁_70세이상,defacto_temporal
+X383,중국외외국인체류인구수_x,foreign_residents
+X384,중국외외국인체류인구수_y,foreign_residents
+X385,중국인체류인구수_x,foreign_residents
+X386,중국인체류인구수_y,foreign_residents
+X387,총 수급자가구 (가구)소계,basic_living_recipients
+X388,총 수급자인원 (명)남자,basic_living_recipients
+X389,총 수급자인원 (명)소계,basic_living_recipients
+X390,총 수급자인원 (명)여자,basic_living_recipients
+X391,총생활인구수,foreign_residents
+X392,총생활인구수_x,foreign_residents
+X393,총생활인구수_y,defacto_age_gender
+X394,총인구_1_20,total_population
+X395,총인구_1_25,total_population
+X396,총인구_1_30,total_population
+X397,총인구_1_35,total_population
+X398,총인구_1_40,total_population
+X399,총인구_1_45,total_population
+X400,총인구_1_50,total_population
+X401,총인구_1_55,total_population
+X402,총인구_1_60,total_population
+X403,총인구_1_65,total_population
+X404,총인구_1_70,total_population
+X405,총인구_1_75,total_population
+X406,총인구_2_20,total_population
+X407,총인구_2_25,total_population
+X408,총인구_2_30,total_population
+X409,총인구_2_35,total_population
+X410,총인구_2_40,total_population
+X411,총인구_2_45,total_population
+X412,총인구_2_50,total_population
+X413,총인구_2_55,total_population
+X414,총인구_2_60,total_population
+X415,총인구_2_65,total_population
+X416,총인구_2_70,total_population
+X417,총인구_2_75,total_population
+X418,출근소요시간 및 근무시간이 많은 집단_1_20,citizen_living_data
+X419,출근소요시간 및 근무시간이 많은 집단_1_25,citizen_living_data
+X420,출근소요시간 및 근무시간이 많은 집단_1_30,citizen_living_data
+X421,출근소요시간 및 근무시간이 많은 집단_1_35,citizen_living_data
+X422,출근소요시간 및 근무시간이 많은 집단_1_40,citizen_living_data
+X423,출근소요시간 및 근무시간이 많은 집단_1_45,citizen_living_data
+X424,출근소요시간 및 근무시간이 많은 집단_1_50,citizen_living_data
+X425,출근소요시간 및 근무시간이 많은 집단_1_55,citizen_living_data
+X426,출근소요시간 및 근무시간이 많은 집단_1_60,citizen_living_data
+X427,출근소요시간 및 근무시간이 많은 집단_1_65,citizen_living_data
+X428,출근소요시간 및 근무시간이 많은 집단_1_70,citizen_living_data
+X429,출근소요시간 및 근무시간이 많은 집단_2_20,citizen_living_data
+X430,출근소요시간 및 근무시간이 많은 집단_2_25,citizen_living_data
+X431,출근소요시간 및 근무시간이 많은 집단_2_30,citizen_living_data
+X432,출근소요시간 및 근무시간이 많은 집단_2_35,citizen_living_data
+X433,출근소요시간 및 근무시간이 많은 집단_2_40,citizen_living_data
+X434,출근소요시간 및 근무시간이 많은 집단_2_45,citizen_living_data
+X435,출근소요시간 및 근무시간이 많은 집단_2_50,citizen_living_data
+X436,출근소요시간 및 근무시간이 많은 집단_2_55,citizen_living_data
+X437,출근소요시간 및 근무시간이 많은 집단_2_60,citizen_living_data
+X438,출근소요시간 및 근무시간이 많은 집단_2_65,citizen_living_data
+X439,출근소요시간 및 근무시간이 많은 집단_2_70,citizen_living_data
+X440,출발지기준_주말_버스승객수,public_transport
+X441,출발지기준_주말_지하철승객수,public_transport
+X442,출발지기준_주말_총승객수,public_transport
+X443,출발지기준_주중_버스승객수,public_transport
+X444,출발지기준_주중_지하철승객수,public_transport
+X445,출발지기준_주중_총승객수,public_transport
+X446,커뮤니케이션이 적은 집단_1_20,citizen_living_data
+X447,커뮤니케이션이 적은 집단_1_25,citizen_living_data
+X448,커뮤니케이션이 적은 집단_1_30,citizen_living_data
+X449,커뮤니케이션이 적은 집단_1_35,citizen_living_data
+X450,커뮤니케이션이 적은 집단_1_40,citizen_living_data
+X451,커뮤니케이션이 적은 집단_1_45,citizen_living_data
+X452,커뮤니케이션이 적은 집단_1_50,citizen_living_data
+X453,커뮤니케이션이 적은 집단_1_55,citizen_living_data
+X454,커뮤니케이션이 적은 집단_1_60,citizen_living_data
+X455,커뮤니케이션이 적은 집단_1_65,citizen_living_data
+X456,커뮤니케이션이 적은 집단_2_20,citizen_living_data
+X457,커뮤니케이션이 적은 집단_2_25,citizen_living_data
+X458,커뮤니케이션이 적은 집단_2_30,citizen_living_data
+X459,커뮤니케이션이 적은 집단_2_35,citizen_living_data
+X460,커뮤니케이션이 적은 집단_2_40,citizen_living_data
+X461,커뮤니케이션이 적은 집단_2_45,citizen_living_data
+X462,커뮤니케이션이 적은 집단_2_50,citizen_living_data
+X463,커뮤니케이션이 적은 집단_2_55,citizen_living_data
+X464,커뮤니케이션이 적은 집단_2_60,citizen_living_data
+X465,커뮤니케이션이 적은 집단_2_65,citizen_living_data
+X466,커뮤니케이션이 적은 집단_2_70,citizen_living_data
+X467,평일 외출이 적은 집단_1_20,citizen_living_data
+X468,평일 외출이 적은 집단_1_25,citizen_living_data
+X469,평일 외출이 적은 집단_1_30,citizen_living_data
+X470,평일 외출이 적은 집단_1_35,citizen_living_data
+X471,평일 외출이 적은 집단_1_40,citizen_living_data
+X472,평일 외출이 적은 집단_1_45,citizen_living_data
+X473,평일 외출이 적은 집단_1_50,citizen_living_data
+X474,평일 외출이 적은 집단_1_55,citizen_living_data
+X475,평일 외출이 적은 집단_1_60,citizen_living_data
+X476,평일 외출이 적은 집단_1_65,citizen_living_data
+X477,평일 외출이 적은 집단_1_70,citizen_living_data
+X478,평일 외출이 적은 집단_2_20,citizen_living_data
+X479,평일 외출이 적은 집단_2_25,citizen_living_data
+X480,평일 외출이 적은 집단_2_30,citizen_living_data
+X481,평일 외출이 적은 집단_2_35,citizen_living_data
+X482,평일 외출이 적은 집단_2_40,citizen_living_data
+X483,평일 외출이 적은 집단_2_45,citizen_living_data
+X484,평일 외출이 적은 집단_2_50,citizen_living_data
+X485,평일 외출이 적은 집단_2_55,citizen_living_data
+X486,평일 외출이 적은 집단_2_60,citizen_living_data
+X487,평일 외출이 적은 집단_2_65,citizen_living_data
+X488,평일 외출이 적은 집단_2_70,citizen_living_data
+X489,평일 외출이 적은 집단_2_75,citizen_living_data
+X490,하이브리드합계 : 계,vehicle_registrations
+X491,하이브리드합계 : 자가용승합,vehicle_registrations
+X492,협회 및 단체 수리 및 기타 개인 서비스업사업체수,business_establishments
+X493,협회 및 단체 수리 및 기타 개인 서비스업종사자수,employees
+X494,휘발유합계 : 계,vehicle_registrations
+X495,휘발유합계 : 자가용승합,vehicle_registrations
+X496,휘발유합계 : 자가용특수,vehicle_registrations
+X497,휴일 외출이 적은 집단_1_20,citizen_living_data
+X498,휴일 외출이 적은 집단_1_25,citizen_living_data
+X499,휴일 외출이 적은 집단_1_30,citizen_living_data
+X500,휴일 외출이 적은 집단_1_35,citizen_living_data
+X501,휴일 외출이 적은 집단_1_40,citizen_living_data
+X502,휴일 외출이 적은 집단_1_45,citizen_living_data
+X503,휴일 외출이 적은 집단_1_50,citizen_living_data
+X504,휴일 외출이 적은 집단_1_55,citizen_living_data
+X505,휴일 외출이 적은 집단_1_60,citizen_living_data
+X506,휴일 외출이 적은 집단_1_65,citizen_living_data
+X507,휴일 외출이 적은 집단_1_75,citizen_living_data
+X508,휴일 외출이 적은 집단_2_20,citizen_living_data
+X509,휴일 외출이 적은 집단_2_25,citizen_living_data
+X510,휴일 외출이 적은 집단_2_30,citizen_living_data
+X511,휴일 외출이 적은 집단_2_35,citizen_living_data
+X512,휴일 외출이 적은 집단_2_40,citizen_living_data
+X513,휴일 외출이 적은 집단_2_45,citizen_living_data
+X514,휴일 외출이 적은 집단_2_50,citizen_living_data
+X515,휴일 외출이 적은 집단_2_55,citizen_living_data
+X516,휴일 외출이 적은 집단_2_60,citizen_living_data
+X517,휴일 외출이 적은 집단_2_65,citizen_living_data
+X518,휴일 외출이 적은 집단_2_75,citizen_living_data

@@ -1,0 +1,11 @@
+# The data are not part of the repository (see README.md)
+data/raster_layers/
+data/*.geojson
+data/land_use_areas.csv
+
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
+*.swp

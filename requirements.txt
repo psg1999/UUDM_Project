@@ -1,29 +1,8 @@
-# PyTorch and Deep Learning
-torch>=1.10.0
-torchvision>=0.11.0
-
-# Numerical Computing
-numpy>=1.21.0
-pandas>=1.3.0
-scipy>=1.7.0
-
-# Machine Learning
-scikit-learn>=1.0.0
-
-# Geospatial Processing
-shapely>=1.8.0
-geopandas>=0.10.0
-
-# Image Processing
-Pillow>=8.4.0
-opencv-python>=4.5.0
-
-# Visualization
-matplotlib>=3.5.0
-seaborn>=0.11.0
-
-# Utilities
-tqdm>=4.62.0
-
-# Optional: For mixed precision training
-# nvidia-apex
+# Python 3.9 or later. The versions in the comments are the ones used for the paper.
+torch>=2.5              # 2.5.1
+numpy>=2.0              # 2.0.2
+scipy>=1.13             # 1.13.1
+scikit-learn>=1.6       # 1.6.1
+opencv-python>=4.10     # 5.0.0
+Pillow>=11.0            # 11.3.0
+shapely>=2.0.6          # 2.0.7
