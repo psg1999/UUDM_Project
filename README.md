@@ -77,36 +77,44 @@ python rulebased.py --model dasymetric --experiment rq1             # or uniform
 ```
 
 Every run prints R², MSE, MAE and WAPE of the test indicators. `--output <folder>` saves the estimates and the weights of
-the neural models. UUDM, Meta-Learning, U-Net and the random forest were run with the seeds 42, 43 and 44; the other
-models give the same result in every run.
-
-On one NVIDIA GeForce RTX 3060 Laptop GPU, UUDM takes about 20 minutes for a fold and 46 minutes for a held-out category
-(Meta-Learning 18 and 43, U-Net 7 and 17). `--device cpu` works but is much slower.
+the neural models, and `--help` lists all options. UUDM, Meta-Learning, U-Net and the random forest were run with the
+seeds 42, 43 and 44; the other models give the same result in every run.
 
 ## Data
 
-All source data are open data and can be obtained from the following providers.
+All source data are open data and can be obtained from the following pages (`OA-` numbers are datasets of the Seoul Open
+Data Plaza).
 
-| Category (number of indicators) | Source | Period |
+| Category (number of indicators) | Dataset | Period |
 |---|---|---|
-| Citizen living data (201), single-person households (24) | "10 groups of interest" dataset, Seoul Metropolitan Government with SK Telecom, [Seoul Open Data Plaza](https://data.seoul.go.kr) | October 2022 |
-| Temporal de facto population (112) | Seoul de facto population by sub-district, Seoul Metropolitan Government with KT, Seoul Open Data Plaza | November 2022 |
+| Citizen living data (201), single-person households (24) | "10 groups of interest" by sub-district, Seoul Metropolitan Government with SK Telecom: [OA-22266](https://data.seoul.go.kr/dataList/OA-22266/F/1/datasetView.do) | October 2022 |
+| Temporal de facto population (112) | Seoul de facto population by sub-district, Seoul Metropolitan Government with KT: [OA-14991](https://data.seoul.go.kr/dataList/OA-14991/S/1/datasetView.do) | November 2022 |
 | De facto population by age and gender (29) | as above | October 2022 |
-| Foreign residents (6) | Seoul de facto population of long- and short-term foreign residents, Seoul Open Data Plaza | October 2022 |
-| Total population (24) | Resident registration population by sex and five-year age group, [Ministry of the Interior and Safety](https://jumin.mois.go.kr) | October 2022 |
-| Basic living recipients (11) | [Seoul Statistics](https://data.seoul.go.kr) | 2022 |
-| Business establishments (15), employees (15) | Census on Establishments, Seoul Statistics | 2022 |
-| Public transport (12) | Public transport origin–destination data, [Seoul TOPIS](https://topis.seoul.go.kr) | November 2022 |
-| Public bicycles (16) | Seoul public bicycle rental records, Seoul Open Data Plaza | 1 and 5 November 2022 |
-| Vehicle registrations (29) | Vehicle registrations by fuel, use and type, Seoul Open Data Plaza | April 2022 |
-| Energy: electricity (12), gas (12) | Building energy use by parcel and month, Building HUB, [Ministry of Land, Infrastructure and Transport](https://www.hub.go.kr) | January–December 2024 |
-| Raster layers | Land characteristics data by parcel, Ministry of Land, Infrastructure and Transport, [VWorld](https://www.vworld.kr) | 2022 |
+| Foreign residents (6) | Seoul de facto population of long-term ([OA-14992](https://data.seoul.go.kr/dataList/OA-14992/S/1/datasetView.do)) and short-term ([OA-14993](https://data.seoul.go.kr/dataList/OA-14993/S/1/datasetView.do)) foreign residents | October 2022 |
+| Total population (24) | Resident registration population by sex and five-year age group: [Ministry of the Interior and Safety](https://jumin.mois.go.kr/ageStatMonth.do) | October 2022 |
+| Basic living recipients (11) | Recipients of basic living support by sub-district: [Seoul Statistics](https://data.seoul.go.kr/dataList/DT201004O1100342020/S/2/datasetView.do) | 2022 |
+| Business establishments (15), employees (15) | Census on Establishments, by industry and sub-district: [Seoul Statistics](https://data.seoul.go.kr/dataList/DT201004O0400042017/S/2/datasetView.do) | 2022 |
+| Public transport (12) | Public transport origin–destination data: [Seoul TOPIS](https://topis.seoul.go.kr/refRoom/openRefRoom_3_4.do) | November 2022 |
+| Public bicycles (16) | Seoul public bicycle rentals and returns by station: [OA-21229](https://data.seoul.go.kr/dataList/OA-21229/F/1/datasetView.do) | 1 and 5 November 2022 |
+| Vehicle registrations (29) | Vehicle registrations by fuel, use and type: [OA-21236](https://data.seoul.go.kr/dataList/OA-21236/A/1/datasetView.do) | April 2022 |
+| Energy: electricity (12), gas (12) | Building energy use by parcel and month, Building HUB, Ministry of Land, Infrastructure and Transport: [electricity](https://www.hub.go.kr/portal/opn/tyb/idx-nbem-elcty.do), [gas](https://www.hub.go.kr/portal/opn/tyb/idx-nbem-gas.do) | January–December 2024 |
+| Raster layers | Land characteristics data by parcel, Ministry of Land, Infrastructure and Transport: [data.go.kr](https://www.data.go.kr/data/15048121/fileData.do) | 2022 |
+| Boundaries | Administrative sub-districts: [admdongkor](https://github.com/vuski/admdongkor), version `ver20221001` | October 2022 |
+
+OA-21229 was discontinued in November 2026; the individual bicycle rentals of 2022 are available as
+[OA-15182](https://data.seoul.go.kr/dataList/OA-15182/F/1/datasetView.do). The Building HUB pages offer the most recent
+months, and earlier months can be requested through the
+[Open API](https://www.data.go.kr/data/15135963/openapi.do).
 
 The models read the following files from `data/`:
 
 - **`subdistrict_stat.geojson`**: 422 sub-districts (WGS 84) with the properties `adm_cd2` (10-digit code), `sgg` (5-digit
   code of the district) and `X1`–`X518`. `indicators.csv` gives the Korean label and the category of each column. In the
-  labels, sex is 1 (male) or 2 (female), and age is the first year of the age group.
+  labels, sex is 1 (male) or 2 (female), and age is the first year of the age group. For the foreign residents, `_x`
+  marks long-term and `_y` short-term stays; `총생활인구수_x` and `총생활인구수` are their totals. The vehicle types in the
+  labels of the vehicle registrations are shifted: private `승합` holds passenger cars, `화물` vans, `특수` trucks and
+  `_승용` special vehicles, and commercial `승합` holds passenger cars and `특수` trucks. The labels were not corrected,
+  because their alphabetical order fixes the splits.
 - **`district_stat.geojson`**: 25 districts with `sgg` and `X1`–`X518`. A district value is the sum of its sub-districts.
 - **`raster_layers/`**: 90 greyscale PNG maps, one for each class of land category (24, file names starting with `A11`),
   zoning (16, `A16`), land-use status (43, `A18`) and terrain height (6, `A20`), and one of the official land price

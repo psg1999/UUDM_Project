@@ -313,7 +313,8 @@ def run(models, description):
     ap.add_argument("--fold", type=int, choices=range(1, 6), help="only this fold (rq1; default: all five)")
     ap.add_argument("--category", choices=list(CATEGORIES), help="only this held-out category (rq2; default: all 14)")
     ap.add_argument("--seed", type=int, default=42)
-    ap.add_argument("--device", default="cuda", help="cuda or cpu (neural models)")
+    ap.add_argument("--device", default="cuda" if torch.cuda.is_available() else "cpu",
+                    help="cuda or cpu (neural models; default: cuda if available)")
     ap.add_argument("--epochs", type=int, help="fewer epochs for a quick test")
     ap.add_argument("--output", help="folder for the test estimates and, for neural models, the weights")
     args = ap.parse_args()
